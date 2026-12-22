@@ -192,6 +192,8 @@ Level ! 的实体会无视遮挡和距离，持续全图追逐，不再脱战；
 
 - 官网首页：<https://backrooms-3d-web.deed.page/>
 - 直接游戏：<https://backrooms-3d-web.deed.page/the_backrooms_3d.html>
+- GitHub 仓库：<https://github.com/billzou2009-creator/backrooms-3d-web>
+- GitHub Pages 镜像：<https://billzou2009-creator.github.io/backrooms-3d-web/>
 - 二维码：`qr-game.png`（纯二维码）、`qr-poster.png`（海报版）
 
 站点托管在 [deed.page](https://deed.page/)（免费静态托管，无需注册）。
@@ -291,6 +293,7 @@ python3 -m http.server 8000
 
 ## 版本
 
+- 2026-12-22：启用 GitHub Pages 镜像与 GitHub 仓库。
 - 2026-12-22：游戏更名为「后室·Backrooms」，标题画面、官网首页、浏览器标题、分享封面与二维码海报同步更新。
 - 2026-12-21 修复开放世界通关后「继续开放世界」仍回到 LMAX 的循环（现在通关后从 Level 0 重新出发）；修复跨模式胶卷条上限残留、终端「关闭 ×」卡死，以及真结局进度误用开放世界照片数的问题。
 - 2026-12-21 调整主线通关方式、体力恢复和追逐时机。增加跨层手记、泄压阀、旅馆值班簿、街区转寄单和中庭限时返程。
