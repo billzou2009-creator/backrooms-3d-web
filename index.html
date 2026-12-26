@@ -204,7 +204,11 @@
     font:11px/1.5 var(--mono);letter-spacing:.12em;color:#d8d2bc;
     display:flex;justify-content:space-between;gap:10px;
   }
-  .shot figcaption span:last-child{color:var(--dim)}
+  .shot figcaption span:last-child{color:#efda94}
+  .shot a,.shot img{display:block}
+  .shot a:focus-visible{outline:2px solid var(--yel);outline-offset:-4px}
+  .shot figcaption{pointer-events:none}
+  .shot:hover,.shot:focus-within{border-color:var(--yel)}
 
   /* ---------- deploy ---------- */
   .deploy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -303,7 +307,7 @@
         <li><b>106</b><span>楼层</span></li>
         <li><b>17</b><span>实体</span></li>
         <li><b>10</b><span>道具</span></li>
-        <li><b>23.5MB</b><span>单文件</span></li>
+        <li><b>60.5 MB</b><span>单文件</span></li>
       </ul>
     </div>
     <figure class="hero-figure">
@@ -316,8 +320,8 @@
 
   <div class="strip" aria-hidden="true">
     <div class="strip-track">
-      <span><b>NO-CLIP</b> · LEVEL 0 THRESHOLD · LEVEL 1 HABITABLE ZONE · LEVEL 2 ABANDONED UTILITY HALLS · LEVEL 5 TERROR HOTEL · LEVEL 7 THALASSOPHOBIA · LEVEL 37 SUBLIMITY · LEVEL 55 PIT STOP · LEVEL 94 MOTION · LEVEL 188 THE COURTYARD OF WINDOWS · LEVEL ! RUN FOR YOUR LIFE · LEVEL 9223372036854775807 · </span>
-      <span><b>NO-CLIP</b> · LEVEL 0 THRESHOLD · LEVEL 1 HABITABLE ZONE · LEVEL 2 ABANDONED UTILITY HALLS · LEVEL 5 TERROR HOTEL · LEVEL 7 THALASSOPHOBIA · LEVEL 37 SUBLIMITY · LEVEL 55 PIT STOP · LEVEL 94 MOTION · LEVEL 188 THE COURTYARD OF WINDOWS · LEVEL ! RUN FOR YOUR LIFE · LEVEL 9223372036854775807 · </span>
+      <span><b>NO-CLIP</b> · LEVEL 0 THRESHOLD · LEVEL 1 HABITABLE ZONE · LEVEL 2 ABANDONED UTILITY HALLS · LEVEL 5 TERROR HOTEL · LEVEL 7 THALASSOPHOBIA · LEVEL 37 SUBLIMITY · LEVEL 55 PIT STOP · LEVEL 94 MOTION · LEVEL 188 THE COURTYARD OF WINDOWS · LEVEL ! LONG FORGOTTEN EXCLAMATION · LEVEL 922 · </span>
+      <span><b>NO-CLIP</b> · LEVEL 0 THRESHOLD · LEVEL 1 HABITABLE ZONE · LEVEL 2 ABANDONED UTILITY HALLS · LEVEL 5 TERROR HOTEL · LEVEL 7 THALASSOPHOBIA · LEVEL 37 SUBLIMITY · LEVEL 55 PIT STOP · LEVEL 94 MOTION · LEVEL 188 THE COURTYARD OF WINDOWS · LEVEL ! LONG FORGOTTEN EXCLAMATION · LEVEL 922 · </span>
     </div>
   </div>
 
@@ -332,7 +336,7 @@
           <a class="btn btn-primary" href="https://backrooms-3d-web.deed.page/the_backrooms_3d.html"><span class="tri" aria-hidden="true">▶</span> 在手机上打开</a>
           <a class="btn" href="https://backrooms-3d-web.deed.page/">在线首页</a>
         </div>
-        <p class="scan-note">已经发布到 deed.page（免费静态托管）。免费站点右下角会有一个小的 “Published with deed.page” 标识；游戏本身不需要联网资源。</p>
+        <p class="scan-note">二维码指向已经发布的在线版本。本地地图更新不会自动同步到这个网址。</p>
       </div>
       <figure class="qr">
         <img src="qr-poster.png" width="430" height="590" loading="lazy" alt="手机扫码直接玩：二维码指向 https://backrooms-3d-web.deed.page/the_backrooms_3d.html">
@@ -385,9 +389,10 @@
     <div class="sec-head">
       <p class="kicker">WHAT'S INSIDE // 游戏内容</p>
       <h2>106 层，走不完的黄色房间</h2>
-      <p>从 Level 0 到 Level 9223372036854775807，主九层、子层级与大量扩展层混在一起；设定以 Wikidot 社区版本为准。</p>
-      <p>标题界面可以直接选择两种玩法：<b>主线调查</b>是固定 20 层、分五章推进的精选路线，含 8 条可选支线；<b>开放世界</b>从开始就能进入，保留全部 106 层、自由跳层地图和原有随机出口网络。两种模式的进度分别存档，相册、实体档案和说明书共享。</p>
+      <p>从前厅的潮地毯到埃舍尔楼梯井。106 层按 Wikidot 英文站和中文站条目改编，各层的原文和作者可在游戏说明书中查看。</p>
+      <p>标题界面可以直接选择两种玩法：<b>主线调查</b>是固定 20 层、分五章推进的精选路线，含 8 条可选支线；<b>开放世界</b>从开始就能进入，可选全部 106 层，保留随机出口并增设与地标相关的路线。两种模式的进度分别存档，相册、实体档案和说明书共享。</p>
     </div>
+    <p class="touch-note"><b>2026-12-24　地图更新</b>　106 层共有 530 个漫游观察点。这次新增 20 个角度，可以近看喷泉水花、泳池阶梯、深海遗骸和帆船舵轮。从标题页选「楼层漫游预览」，再按 V 切换观察点、H 隐藏界面、Esc 返回标题。漫游不会保存游戏进度。</p>
     <p class="touch-note"><b>2026-12-22 更新：</b>游戏更名为《后室·Backrooms》，标题画面、官网首页、浏览器标题、分享封面与二维码海报同步启用新名称。</p>
     <p class="touch-note"><b>2026-12-21 更新：</b>更新主线终章与结局流程：终末螺旋阶的三段磁带校对、现场取证、中继补给与回传选择；新增跨层手记、泄压阀、旅馆值班簿、街区转寄单和中庭限时返程；主线通关后可以选层补录。修复开放世界通关后「继续开放世界」仍回到 LMAX 的循环（现在回到 Level 0 起点），并修复跨模式胶卷条上限残留、终端「关闭 ×」卡死和真结局进度串用开放世界照片数的问题。</p>
     <p class="touch-note"><b>2026-12-19 更新：</b>窃皮者与邻里守望换用全新 3D 模型——每只约 2.5 万三角面、1024 贴图，并重新绑定 22 / 26 根骨骼。邻里守望现在有八条腿；原有的追猎、注视和受光退缩行为保留，实体档案的「演示」也能查看新模型动作。</p>
@@ -398,8 +403,8 @@
       <article class="card">
         <span class="num">01</span>
         <h3>106 个楼层</h3>
-        <p>Level 0 Threshold、Level 5 Terror Hotel、Level 37 Sublimity、Level 55 Pit Stop、Level 94 Motion、Level 188 The Courtyard of Windows、Level Fun =)、Level ! Run For Your Life，直到 Level 9223372036854775807。</p>
-        <p>每层都有独立贴图、灯光、雾和退出方式，多数有实体；开放世界中多数关卡有 1–2 个随机去向，部分另有隐蔽的备用出口。</p>
+        <p>Level 0 Threshold、Level 5 Terror Hotel、Level 37 Sublimity、Level 55 Pit Stop、Level 94 Motion、Level 188 The Courtyard of Windows、Level Fun =)、Level ! 尘封已久的感叹号，直到 Level 922 埃舍尔楼梯井。</p>
+        <p>沿着水道、楼梯、检修门和藏在摆设里的线索寻找出路。部分通道需要先完成交互。主线和开放世界的出口可能不同。</p>
       </article>
       <article class="card">
         <span class="num">02</span>
@@ -416,7 +421,7 @@
       <article class="card">
         <span class="num">04</span>
         <h3>马尼拉房间</h3>
-        <p>靠近 Level 0 的房门，等准星亮起后交互即可推开。桌子和箱子上有补给物资。拾取桌上的《M.E.G. 后室全层级生存说明书》后，按 M 或从暂停菜单进入说明书，就能搜索各层攻略。</p>
+        <p>靠近 Level 0 的房门，等准星亮起后交互即可推开。留意桌上的笔记。拾取桌上的《M.E.G. 后室全层级生存说明书》后，按 M 或从暂停菜单进入说明书，就能搜索各层攻略。</p>
       </article>
       <article class="card">
         <span class="num">05</span>
@@ -447,30 +452,48 @@
       <span><b>55</b>Pit Stop</span>
       <span><b>94</b>Motion</span>
       <span><b>188</b>The Courtyard of Windows</span>
-      <span><b>!</b>Run For Your Life</span>
+      <span><b>!</b>尘封已久的感叹号</span>
       <span><b>FUN</b>=)</span>
-      <span class="hot"><b>MAX</b>9223372036854775807</span>
+      <span class="hot"><b>922</b>埃舍尔楼梯井</span>
     </div>
   </section>
 
   <section class="section" id="shots">
     <div class="sec-head">
-      <p class="kicker">RECOVERED TAPES // 截图</p>
-      <h2>画面</h2>
-      <p>VHS 取景框、真实 3D 墙体与灯光、手电与闪光灯。以下截图来自早期版本，最终画面以游戏内为准。</p>
+      <p class="kicker">MAPS 106 // 530 处漫游观察点</p>
+      <h2>从画面走进地图</h2>
+      <p>以下为本地游戏实景。点击图片即可从对应机位进入漫游。</p>
     </div>
     <div class="gallery">
       <figure class="shot">
-        <img src="screenshots/manila-room.jpg" loading="lazy" width="1400" height="688" alt="Level 0 的马尼拉房间：黄色壁纸、门牌、木箱、桌子和补给物资。">
-        <figcaption><span>LEVEL 0 · THRESHOLD</span><span>马尼拉房间</span></figcaption>
+        <a href="the_backrooms_3d.html#tour/L0/arches" aria-label="漫游 LEVEL 0 · THRESHOLD · 黄色拱廊">
+          <img src="screenshots/L0-arches.jpg" loading="lazy" width="1600" height="900" alt="前厅的拱洞和加厚的地毯台阶">
+        </a>
+        <figcaption><span>LEVEL 0 · THRESHOLD</span><span>黄色拱廊 ↗</span></figcaption>
       </figure>
       <figure class="shot">
-        <img src="screenshots/manila-door.jpg" loading="lazy" width="1400" height="714" alt="通往马尼拉房间的门，白色门框、木门与“E 打开房门”提示。">
-        <figcaption><span>MANILA ROOM</span><span>交互开门</span></figcaption>
+        <a href="the_backrooms_3d.html#tour/L37/iris" aria-label="漫游 LEVEL 37 · SUBLIMITY · 池中圆环">
+          <img src="screenshots/L37-iris.jpg" loading="lazy" width="1600" height="900" alt="白瓷柱廊里半浸在水下的圆环">
+        </a>
+        <figcaption><span>LEVEL 37 · SUBLIMITY</span><span>池中圆环 ↗</span></figcaption>
       </figure>
       <figure class="shot">
-        <img src="screenshots/suburbs.jpg" loading="lazy" width="1400" height="729" alt="Level 9 郊区：夜间的砖墙房子、亮着的窗户和一扇门。">
-        <figcaption><span>LEVEL 9 · THE SUBURBS</span><span>夜里的房门</span></figcaption>
+        <a href="the_backrooms_3d.html#tour/L31/start" aria-label="漫游 LEVEL 31 · 旱冰场 · 星形灯架">
+          <img src="screenshots/L31-start.jpg" loading="lazy" width="1600" height="900" alt="旱冰场上空的灯架与地板上的倒影">
+        </a>
+        <figcaption><span>LEVEL 31 · 旱冰场</span><span>星形灯架 ↗</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="the_backrooms_3d.html#tour/L94/ripples" aria-label="漫游 LEVEL 94 · MOTION · 杏仁水喷泉">
+          <img src="screenshots/L94-ripples.jpg" loading="lazy" width="1600" height="900" alt="水柱从金色喷嘴落入镇中心的浅池">
+        </a>
+        <figcaption><span>LEVEL 94 · MOTION</span><span>杏仁水喷泉 ↗</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="the_backrooms_3d.html#tour/L97/wheel" aria-label="漫游 LEVEL 97 · LIGHTHOUSE · 舵轮与桅索">
+          <img src="screenshots/L97-wheel.jpg" loading="lazy" width="1600" height="900" alt="从帆船的舵轮看向木舱和两侧的绳梯">
+        </a>
+        <figcaption><span>LEVEL 97 · LIGHTHOUSE</span><span>舵轮与桅索 ↗</span></figcaption>
       </figure>
     </div>
   </section>
@@ -513,9 +536,9 @@ python3 -m http.server 8000</code></pre>
 ├── og-cover.jpg
 ├── README.md
 └── screenshots/
-    ├── manila-room.jpg
-    ├── manila-door.jpg
-    └── suburbs.jpg</pre>
+    ├── L0-arches.jpg
+    ├── L37-iris.jpg
+    └── …</pre>
       <div class="notes">
         <p>更新游戏时，只需要用新的 <code>the_backrooms_3d.html</code> 替换同名文件，首页会自动指向它。</p>
         <p>更多说明（包括 DNS、常见问题、如何改标题）见 <a href="README.md">README.md</a>。</p>
