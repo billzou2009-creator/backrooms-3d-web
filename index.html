@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>后室·Backrooms — 网页版</title>
-<meta name="description" content="后室·Backrooms 是一款可离线游玩的第一人称探索游戏。主线调查 20 层与开放世界 206 层两种模式，17 种实体、10 件道具，设定以 Wikidot 版本为主。整个游戏就是一个 HTML 文件。">
+<meta name="description" content="后室·Backrooms 是一款可离线游玩的第一人称探索游戏。主线调查 20 层与开放世界 206 层两种模式，17 种实体、10 件道具，设定以 Wikidot 版本为主。整个游戏可在浏览器中离线运行。">
 <meta name="theme-color" content="#0b0a07">
 <meta property="og:title" content="后室·Backrooms">
 <meta property="og:description" content="潮湿的地毯上只有你自己的脚印。20 层主线调查或 206 层开放世界，打开网页即可游玩。">
@@ -307,7 +307,7 @@
         <li><b>206</b><span>楼层</span></li>
         <li><b>17</b><span>实体</span></li>
         <li><b>10</b><span>道具</span></li>
-        <li><b>161.9 MB</b><span>单文件</span></li>
+        <li><b>161.9 MB</b><span>分卷加载</span></li>
       </ul>
     </div>
     <figure class="hero-figure">
@@ -600,7 +600,8 @@ python3 -m http.server 8000</code></pre>
     <div class="tree">
       <pre>site/
 ├── <b>index.html</b>              官网首页（本页）
-├── <b>the_backrooms_3d.html</b>   游戏本体，单文件
+├── <b>the_backrooms_3d.html</b>   游戏入口，同步加载 4 个数据分卷
+├── data206-1.js … data206-4.js  6215 条内嵌素材分卷
 ├── favicon.svg
 ├── og-cover.jpg
 ├── README.md
@@ -620,7 +621,7 @@ python3 -m http.server 8000</code></pre>
 
 <footer class="site-foot">
   <div class="foot-in">
-    <div class="foot-brand">∞ 后室·Backrooms<small>WEB EDITION · SINGLE HTML FILE</small></div>
+    <div class="foot-brand">∞ 后室·Backrooms<small>WEB EDITION · OFFLINE READY</small></div>
     <nav class="foot-links" aria-label="页脚导航">
       <a href="the_backrooms_3d.html">进入游戏</a>
       <a href="#scan">扫码</a>
